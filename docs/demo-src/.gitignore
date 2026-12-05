@@ -1,0 +1,6 @@
+.venv/
+s[1-4].mp4
+list.txt
+Backtick-demo*.mp4
+*.part.mp4
+__pycache__/
